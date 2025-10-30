@@ -7,3 +7,4 @@ async def test_root(session):
         data = await resp.json()
         assert data["status"] == "ok"
 
+
